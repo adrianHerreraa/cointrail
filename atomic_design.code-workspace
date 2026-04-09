@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "atomic_design"
+		},
+		{
+			"path": "cointrail"
+		},
+		{
+			"path": "common"
+		},
+		{
+			"path": "dependencies"
+		},
+		{
+			"path": "localizations"
+		},
+		{
+			"path": "models"
+		}
+	],
+	"settings": {}
+}
